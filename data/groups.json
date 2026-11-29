@@ -1,5 +1,24 @@
 [
   {
+    "id": "saas-customer-success-churn-reduction-hub-forum-9",
+    "title": "Product Hunt Launch Network",
+    "platform": "Forum",
+    "category": "Launches",
+    "memberCount": "950,000+ members",
+    "description": "The definitive launchpad for new software products, community upvoting, Maker discussions, and feedback.",
+    "joinUrl": "https://www.producthunt.com",
+    "tags": [
+      "producthunt",
+      "launches",
+      "makers",
+      "forum"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-11-29"
+  },
+  {
     "id": "saas-customer-success-churn-reduction-hub-reddit-8",
     "title": "r/marketing SaaS Customer Acquisition",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-26"
   },
   {
@@ -492,24 +511,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": "saas-customer-success-churn-reduction-hub-forum-9",
-    "title": "Product Hunt Launch Network",
-    "platform": "Forum",
-    "category": "Launches",
-    "memberCount": "950,000+ members",
-    "description": "The definitive launchpad for new software products, community upvoting, Maker discussions, and feedback.",
-    "joinUrl": "https://www.producthunt.com",
-    "tags": [
-      "producthunt",
-      "launches",
-      "makers",
-      "forum"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "saas-customer-success-churn-reduction-hub-forum-10",
