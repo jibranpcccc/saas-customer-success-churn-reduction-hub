@@ -534,6 +534,33 @@
         
         footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 40px 20px 0; border-top: 1px solid var(--border); margin-top: 50px; }
     </style>
+    <!-- EMPIRE-OWN-TRACKER -->
+    <script>
+      (function(){
+        var ep="https://empire-pulse-stats.netlify.app/api/hit",sl="saas-customer-success-churn-reduction-hub";
+        function send(ev,tgt){
+          try{
+            var qs=new URLSearchParams(location.search);
+            var d={s:sl,h:location.hostname,p:location.pathname,r:document.referrer||'',u:qs.get('utm_source')||'',e:ev,t:tgt||''};
+            var body=JSON.stringify(d);
+            if(navigator.sendBeacon){navigator.sendBeacon(ep,new Blob([body],{type:'text/plain'}));}
+            else{fetch(ep,{method:'POST',mode:'cors',keepalive:true,headers:{'Content-Type':'text/plain'},body:body}).catch(function(){});}
+          }catch(e){}
+        }
+        send('view','');
+        document.addEventListener('click',function(ev){
+          var el=ev.target&&ev.target.closest?ev.target.closest('a[href^="http"],.copy-btn'):null;
+          if(!el)return;
+          if(el.tagName==='A'){
+            try{var u=new URL(el.href);if(u.hostname&&u.hostname!==location.hostname)send('click',el.href.slice(0,200));}catch(e){}
+          }else{
+            send('click','copy:'+(el.getAttribute('data-url')||el.textContent||'').trim().slice(0,80));
+          }
+        },true);
+      })();
+    </script>
+    <noscript><img src="https://empire-pulse-stats.netlify.app/api/pixel?s=saas-customer-success-churn-reduction-hub&h=jibranpcccc.github.io&p=/" width="1" height="1" alt="" style="position:absolute;opacity:0;pointer-events:none"></noscript>
+    <!-- /EMPIRE-OWN-TRACKER -->
 </head>
 <body>
     
