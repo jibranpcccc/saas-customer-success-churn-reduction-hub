@@ -192,12 +192,15 @@
         }
         send('view','');
         document.addEventListener('click',function(ev){
-          var el=ev.target&&ev.target.closest?ev.target.closest('a[href^="http"],.copy-btn'):null;
+          var el=ev.target&&ev.target.closest?ev.target.closest('a[href^="http"],.copy-btn,.btn-copy-invite'):null;
           if(!el)return;
           if(el.tagName==='A'){
             try{var u=new URL(el.href);if(u.hostname&&u.hostname!==location.hostname)send('click',el.href.slice(0,200));}catch(e){}
           }else{
-            send('click','copy:'+(el.getAttribute('data-url')||el.textContent||'').trim().slice(0,80));
+            var oc=el.getAttribute('onclick')||'';
+            var m=oc.match(/https?:\/\/[^'"\s)]+/);
+            var tgt=el.getAttribute('data-url')||(m?m[0]:'')||(el.textContent||'').trim();
+            send('click','copy:'+tgt.slice(0,120));
           }
         },true);
       })();
