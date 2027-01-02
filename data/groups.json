@@ -1,5 +1,24 @@
 [
   {
+    "id": "saas-customer-success-churn-reduction-hub-reddit-25",
+    "title": "r/golang High Performance APIs",
+    "platform": "Reddit",
+    "category": "Golang",
+    "memberCount": "250,000+ members",
+    "description": "Discussions on Go microservices, standard library performance, and cloud API services.",
+    "joinUrl": "https://www.reddit.com/r/golang/",
+    "tags": [
+      "golang",
+      "microservices",
+      "apis",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "saas-customer-success-churn-reduction-hub-reddit-24",
     "title": "r/Python Backend Architecture",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -796,24 +815,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": "saas-customer-success-churn-reduction-hub-reddit-25",
-    "title": "r/golang High Performance APIs",
-    "platform": "Reddit",
-    "category": "Golang",
-    "memberCount": "250,000+ members",
-    "description": "Discussions on Go microservices, standard library performance, and cloud API services.",
-    "joinUrl": "https://www.reddit.com/r/golang/",
-    "tags": [
-      "golang",
-      "microservices",
-      "apis",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "saas-customer-success-churn-reduction-hub-reddit-26",
